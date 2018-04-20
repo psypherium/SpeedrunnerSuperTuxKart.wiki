@@ -9,7 +9,7 @@
 - https://www.youtube.com/user/AlayanT
 - I highly encourage anyone to push and pull all sorts of strange experimental code here
 
-## Precompiled SpeedrunnerSuperTuxKart 0.9.3 Download (Linux x64):
+## SpeedrunnerSuperTuxKart 0.9.3 Download (Linux x64):
 - SpeedrunnerSuperTuxKart is made from 0.9.3 frozen code + Alayan's timer mod
 - https://github.com/psypherium/SpeedrunnerSuperTuxKart/releases/download/0.9.3-timer/supertuxkart-0.9.3-speedrunner_edition.tar.gz
 
