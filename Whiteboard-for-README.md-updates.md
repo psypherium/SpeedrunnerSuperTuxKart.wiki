@@ -4,14 +4,16 @@
 <hr><br><br>
 
 ## Information
-- SuperTuxKart - Modern edition is an code learning experiment
+- SuperTuxKart - Modern edition is an code learning experiment inspired by Alayan's codework on timing mods and base game development
+- https://www.speedrun.com/user/Alayan
+- https://www.youtube.com/user/AlayanT
 - I highly encourage anyone to push and pull all sorts of strange experimental code here
 
 ## Precompiled SpeedrunnerSuperTuxKart 0.9.3 Download (Linux x64):
 - SpeedrunnerSuperTuxKart is made from 0.9.3 frozen code + Alayan's timer mod
 - https://github.com/psypherium/SpeedrunnerSuperTuxKart/releases/download/0.9.3-timer/supertuxkart-0.9.3-speedrunner_edition.tar.gz
 
-## Precompiled STK Git+SVN Build as of 20/04/18
+## Precompiled STK Git+SVN Build as of 20/04/18 (Linux x64):
 - https://github.com/psypherium/SpeedrunnerSuperTuxKart/releases/download/0.9.4-pre_alpha/stk-git.tar.gz
 
 # Fork Info
