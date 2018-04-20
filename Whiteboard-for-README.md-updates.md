@@ -4,19 +4,18 @@
 
 <hr><br><br>
 
-## Precompiled 0.9.3 Download:
+## Fork Info
+My plans for this fork are:
+- To host binary files for SSTK (Precompiled from 0.9.3 frozen code)
+- To hold code for SSTK-M (+SSTK-MP patch)
+- To hold a precompiled binary of recent git code (0.9.4 pre-alpha)
+- To learn stuff about code
+## Precompiled SSTK 0.9.3 Download (Linux x64):
 - https://github.com/psypherium/SpeedrunnerSuperTuxKart/releases/download/0.9.3-timer/supertuxkart-0.9.3-speedrunner_edition.tar.gz
 ### Information
-- tar.gz is precompiled from 0.9.3 frozen code + timer
-- Source code is latest git code + timer
-### Current Features:
-- Added alayans timer mod
-- Uploaded precompiled binaries
-### Planned Features:
-- Upload Precompiled Binary of latest git code (0.9.4 pre-alpha)
-### SSTK 0.9.4 Roadmap:
-- Hardfreeze when 0.9.4 code released
-### SSTK-M(P) {SpeedrunnerSuperTuxKart - Modern edition (PsyFork)} 0.9.4 Roadmap:
+- SpeedrunnerSuperTuxKart is made from 0.9.3 frozen code + Alayan's timer mod
+- Source code is an area for code experimentation
+### SSTK-M(P) {SpeedrunnerSuperTuxKart - Modern edition (PsyFork)} 0.9.4 Feature Plans:
 - Antifreeze code
 - Replace all .OGG files with 192khtz .OPUS CC4.0 techno (except the Hacienda song)
 - music from psypherium, also planning to negotiate fully open licensing arrangements from various underground artists (binaerpilot? HoQ?)
