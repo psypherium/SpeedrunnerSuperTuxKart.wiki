@@ -25,7 +25,6 @@ wget -O ~/.local/share/warzone2100-master/sequences.wz "https://downloads.source
 
 ***
 ***
-***
 
 (
 if the above direct link does not work for some reason - 
@@ -38,4 +37,10 @@ and put them here:
 
 ~/.local/share/warzone2100-master/ 
 )
+
 ***
+
+The game can then be started using this command:
+
+~/wz/install/bin/wz2100
+
