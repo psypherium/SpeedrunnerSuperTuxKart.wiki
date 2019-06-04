@@ -21,3 +21,15 @@ cd
 rm -rf warzone2100
 
 wget -O ~/.local/share/warzone2100-master/sequences.wz "https://downloads.sourceforge.net/project/warzone2100/warzone2100/Videos/high-quality-en/sequences.wz?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fwarzone2100%2Ffiles%2Fwarzone2100%2FVideos%2Fhigh-quality-en%2Fsequences.wz%2Fdownload%3Fuse_mirror%3Dnchc%26r%3Dhttps%253A%252F%252Fsourceforge.net%252Fprojects%252Fwarzone2100%252Ffiles%252Fwarzone2100%252FVideos%252Fhigh-quality-en%252Fsequences.wz%252Fdownload&ts=1559653823"
+
+(
+if the above direct link does not work for some reason - 
+
+download campaign videos manually here:
+
+https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/high-quality-en/
+
+and put them here:
+
+~/.local/share/warzone2100-master/ 
+)
