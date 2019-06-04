@@ -1,4 +1,4 @@
-# from a clean install, you can run the following commands to build Warzone2100 from source:
+# from a clean install, you can run the following commands to build Warzone2100 from source & download campaign videos directly to the correct directory:
 
 
 
