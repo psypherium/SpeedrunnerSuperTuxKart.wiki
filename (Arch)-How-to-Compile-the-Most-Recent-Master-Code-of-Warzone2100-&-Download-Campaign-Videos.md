@@ -42,5 +42,4 @@ and put them here:
 
 The game can then be started using this command:
 
-~/wz/install/bin/wz2100
-
+~/wz/install/bin/warzone2100
